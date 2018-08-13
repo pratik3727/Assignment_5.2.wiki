@@ -1,9 +1,11 @@
 #Assignment 5.2
 
 1. Find P value in problem 2
+
 If alpha value is 5% significance level in this case, then Z score is less then -1.96 or greater than 1.96
 X<- pnorm(1.96, 0, 1)
-Ans: = 0.927855
+Then 
+Ans : X = 0.927855
 
 
 2. How do you test the proportions and compare against hypothetical props? Test Hypothesis: proportion of automatic cars is 40%.
